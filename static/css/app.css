@@ -809,8 +809,8 @@ label.check input { vertical-align: -2px; margin-right: 4px; }
 
 .basmala {
     text-align: center;
-    padding-top: 12px;
-    padding-bottom: 12px;
+    padding-top: 20px;
+    padding-bottom: 20px;
 }
 
 .basmala img {
@@ -818,7 +818,7 @@ label.check input { vertical-align: -2px; margin-right: 4px; }
     width: 420px;
     max-width: 100%;
     height: auto;
-    margin: 0 auto 8px;
+    margin: 0 auto 10px;
 }
 
 .basmala-ru {
