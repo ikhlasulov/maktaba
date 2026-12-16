@@ -73,6 +73,9 @@ python3 app.py --port 8765
 
 Open <http://127.0.0.1:8765/> in your browser.
 
+On Linux, run `./start.sh` after building `maktaba.db`; an optional port can
+be passed as the first argument, for example `./start.sh 8766`.
+
 On Windows, run `start.bat` after building `maktaba.db`. The server listens on
 `127.0.0.1` only and opens the database in read-only mode.
 
@@ -81,6 +84,7 @@ On Windows, run `start.bat` after building `maktaba.db`. The server listens on
 ```text
 app.py                local HTTP server and JSON API
 build_db.py           builds maktaba.db from data/*.json
+start.sh              Linux launcher
 start.bat             Windows launcher
 data/
   quran/              surahs, ayahs, translations and tafsir
