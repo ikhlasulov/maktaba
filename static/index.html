@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="utf-8">
+<title>Мактаба — исламская библиотека</title>
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png">
+<meta name="viewport" content="width=1160">
+<meta name="description" content="Исламская библиотека: Коран, хадисы, намаз.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div id="top">
+    <div class="shell">
+        <div class="brand">
+            <a href="#/" class="brand-link">
+                <span class="brand-ar">مكتبة</span><span class="brand-ru">Мактаба</span>
+            </a>
+            <div class="brand-sub">Коран · Хадисы · Намаз</div>
+        </div>
+        <div class="top-search">
+            <span class="top-search-label">Поиск по всей библиотеке</span>
+            <form id="topSearch" action="#/search" method="get">
+                <input type="text" id="topQ" name="q" class="txt" value="" placeholder="Слово или часть слова…">
+                <button type="submit" class="btn btn-blue">Найти</button>
+            </form>
+            <div class="top-links">
+                <a href="#/help">Справка</a> ·
+                <a href="#/db">Обозреватель базы</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="nav">
+    <div class="shell">
+        <ul id="mainnav">
+            <li><a href="#/" data-nav="home">Главная</a></li>
+            <li><a href="#/quran" data-nav="quran">Коран</a></li>
+            <li><a href="#/hadith" data-nav="hadith">Хадисы</a></li>
+            <li><a href="#/namaz" data-nav="namaz">Намаз</a></li>
+            <li><a href="#/search" data-nav="search">Поиск</a></li>
+            <li><a href="#/db" data-nav="db">Обозреватель базы</a></li>
+        </ul>
+    </div>
+</div>
+
+<div id="wrap">
+    <div class="shell">
+        <div id="crumbs"></div>
+        <div id="layout">
+            <div id="side"></div>
+            <div id="content"></div>
+        </div>
+    </div>
+</div>
+
+<div id="footer">
+    <div class="shell">
+        <div class="foot-left" id="footStats">Загрузка сведений о библиотеке…</div>
+        <div class="foot-right"><a href="#/help">О программе</a></div>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" style="display:none"><div id="dialog" class="dialog"></div></div>
+
+<script src="js/core.js"></script>
+<script src="js/home.js"></script>
+<script src="js/quran.js"></script>
+<script src="js/hadith.js"></script>
+<script src="js/namaz.js"></script>
+<script src="js/search.js"></script>
+<script src="js/db.js"></script>
+<script src="js/help.js"></script>
+</body>
+</html>

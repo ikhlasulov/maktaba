@@ -1,0 +1,11 @@
+[
+{"id":"abudawud","name_en":"Sunan Abu Dawud","name_ru":"Сунан Абу Дауда","name_ar":"سنن أبي داود","author_ru":"Имам Абу Дауд","author_ar":"الإمام أبو داود","hadiths_count":4657,"sections_count":43},
+{"id":"bukhari","name_en":"Sahih al Bukhari","name_ru":"Сахих аль-Бухари","name_ar":"صحيح البخاري","author_ru":"Имам аль-Бухари","author_ar":"الإمام البخاري","hadiths_count":7503,"sections_count":97},
+{"id":"ibnmajah","name_en":"Sunan Ibn Majah","name_ru":"Сунан Ибн Маджи","name_ar":"سنن ابن ماجه","author_ru":"Имам Ибн Маджа","author_ar":"الإمام ابن ماجه","hadiths_count":346,"sections_count":38},
+{"id":"malik","name_en":"Muwatta Malik","name_ru":"Муватта Малика","name_ar":"موطأ مالك","author_ru":"Имам Малик ибн Анас","author_ar":"الإمام مالك بن أنس","hadiths_count":66,"sections_count":61},
+{"id":"muslim","name_en":"Sahih Muslim","name_ru":"Сахих Муслим","name_ar":"صحيح مسلم","author_ru":"Имам Муслим","author_ar":"الإمام مسلم","hadiths_count":3127,"sections_count":57},
+{"id":"nasai","name_en":"Sunan an Nasai","name_ru":"Сунан ан-Насаи","name_ar":"سنن النسائي","author_ru":"Имам ан-Насаи","author_ar":"الإمام النسائي","hadiths_count":319,"sections_count":51},
+{"id":"nawawi","name_en":"Forty Hadith of an-Nawawi","name_ru":"Сорок хадисов ан-Навави","name_ar":"الأربعون النووية","author_ru":"Имам ан-Навави","author_ar":"الإمام النووي","hadiths_count":32,"sections_count":1},
+{"id":"qudsi","name_en":"Forty Hadith Qudsi","name_ru":"Сорок кудси хадисов","name_ar":"الأحاديث القدسية","author_ru":"Неизвестный (Кудси)","author_ar":"غير معروف","hadiths_count":18,"sections_count":1},
+{"id":"tirmidhi","name_en":"Jami At Tirmidhi","name_ru":"Джами ат-Тирмизи","name_ar":"جامع الترمذي","author_ru":"Имам ат-Тирмизи","author_ar":"الإمام الترمذي","hadiths_count":318,"sections_count":49}
+]

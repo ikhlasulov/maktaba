@@ -1,0 +1,7 @@
+maktaba.db
+maktaba.db-*
+maktaba.zip
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
