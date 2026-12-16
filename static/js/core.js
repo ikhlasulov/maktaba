@@ -9,6 +9,8 @@ var App = (function () {
     var collectionsCache = null;
     var dialogKeyHandler = null;
     var noticeTimer = null;
+    var themeKey = "maktaba.theme";
+    var currentTheme = "light";
 
     
 
@@ -284,6 +286,47 @@ var App = (function () {
                 
             }
         }
+    };
+
+    function readTheme() {
+        try {
+            return window.localStorage.getItem(themeKey) === "dark" ? "dark" : "light";
+        } catch (e) {
+            return "light";
+        }
+    }
+
+    function writeTheme(theme) {
+        try {
+            window.localStorage.setItem(themeKey, theme);
+        } catch (e) {
+            
+        }
+    }
+
+    api.getTheme = function () {
+        return currentTheme;
+    };
+
+    api.applyTheme = function (theme) {
+        currentTheme = theme === "dark" ? "dark" : "light";
+        document.documentElement.className = "theme-" + currentTheme;
+        var button = api.$("themeToggle");
+        if (button) {
+            if (currentTheme === "dark") {
+                button.innerHTML = "Светлая тема";
+                button.title = "Включить светлую тему";
+            } else {
+                button.innerHTML = "Тёмная тема";
+                button.title = "Включить тёмную тему";
+            }
+        }
+    };
+
+    api.toggleTheme = function () {
+        var next = currentTheme === "dark" ? "light" : "dark";
+        writeTheme(next);
+        api.applyTheme(next);
     };
 
     
@@ -758,6 +801,13 @@ var App = (function () {
     };
 
     api.init = function () {
+        api.applyTheme(readTheme());
+        var themeToggle = api.$("themeToggle");
+        if (themeToggle) {
+            themeToggle.onclick = function () {
+                api.toggleTheme();
+            };
+        }
         var form = api.$("topSearch");
         if (form) {
             form.onsubmit = function () {

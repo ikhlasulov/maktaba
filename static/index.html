@@ -10,6 +10,17 @@
 <link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png">
 <meta name="viewport" content="width=1160">
 <meta name="description" content="Исламская библиотека: Коран, хадисы, намаз.">
+<script>
+(function () {
+    var theme = "light";
+    try {
+        if (window.localStorage.getItem("maktaba.theme") === "dark") {
+            theme = "dark";
+        }
+    } catch (e) {}
+    document.documentElement.className = "theme-" + theme;
+})();
+</script>
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -29,6 +40,7 @@
                 <button type="submit" class="btn btn-blue">Найти</button>
             </form>
             <div class="top-links">
+                <button type="button" class="theme-toggle" id="themeToggle" title="Включить тёмную тему">Тёмная тема</button> ·
                 <a href="#/help">Справка</a> ·
                 <a href="#/db">Обозреватель базы</a>
             </div>

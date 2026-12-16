@@ -187,6 +187,28 @@ hr {
 .top-links a { color: #e9f3fd; }
 .top-links a:hover { color: #fff; }
 
+.theme-toggle {
+    margin: 0 2px 0 0;
+    padding: 1px 7px;
+    border: 1px solid rgba(255, 255, 255, .32);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, .12);
+    color: #eef6fd;
+    font: 11px/16px "Segoe UI", Tahoma, Arial, sans-serif;
+    cursor: pointer;
+    vertical-align: baseline;
+}
+
+.theme-toggle:hover {
+    background: rgba(255, 255, 255, .22);
+    color: #fff;
+}
+
+.theme-toggle:focus {
+    outline: 1px dotted #fff;
+    outline-offset: 1px;
+}
+
 /* ---------- главное меню ---------- */
 
 #nav {
@@ -821,6 +843,10 @@ label.check input { vertical-align: -2px; margin-right: 4px; }
     margin: 0 auto 10px;
 }
 
+.basmala img.basmala-dark {
+    display: none;
+}
+
 .basmala-ru {
     color: #173e6b;
     font: 15px/1.4 Georgia, "Times New Roman", serif;
@@ -1229,10 +1255,493 @@ mark {
 #footer .foot-right { float: right; }
 #footer b { color: #1d4e89; }
 
+/* ---------- тёмная тема ---------- */
+
+.theme-dark body {
+    color: #d7e2eb;
+    background: #0f171f;
+    background: linear-gradient(to bottom, #131e28 0, #0f1820 320px, #0d151c 100%);
+}
+
+.theme-dark a { color: #7dbcf0; }
+.theme-dark a:hover { color: #f0a184; }
+
+.theme-dark h1, .theme-dark h2, .theme-dark h3, .theme-dark h4 {
+    color: #e6eef7;
+}
+
+.theme-dark hr {
+    border-top-color: #2b3f50;
+    border-bottom-color: #16222d;
+}
+
+.theme-dark .muted { color: #8fa5b9; }
+.theme-dark .error-text { color: #f08d81; }
+.theme-dark .ok-text { color: #7bd092; }
+
+.theme-dark #top {
+    background: #23425f;
+    background: -ms-linear-gradient(top, #2c5073 0%, #1d3a55 52%, #152c41 100%);
+    background: linear-gradient(to bottom, #2c5073 0%, #1d3a55 52%, #152c41 100%);
+    border-bottom-color: #0d2031;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14);
+}
+
+.theme-dark .brand-sub { color: #bcd4e8; }
+.theme-dark .top-search-label { color: #b9d3e9; }
+.theme-dark .top-search .txt {
+    border-color: #1d354a;
+    background: #0e1922;
+    color: #dce7f0;
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, .35);
+}
+.theme-dark .top-links { color: #b6cfe5; }
+.theme-dark .top-links a { color: #e9f3fd; }
+.theme-dark .top-links a:hover { color: #fff; }
+.theme-dark .theme-toggle {
+    border-color: rgba(255, 255, 255, .28);
+    background: rgba(255, 255, 255, .10);
+}
+
+.theme-dark #nav {
+    background: #1d3852;
+    background: -ms-linear-gradient(top, #274764 0%, #1a334c 55%, #132940 100%);
+    background: linear-gradient(to bottom, #274764 0%, #1a334c 55%, #132940 100%);
+    border-top-color: #3c6488;
+    border-bottom-color: #0b1c2c;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10);
+}
+
+.theme-dark #mainnav a {
+    color: #e2edf7;
+    border-right-color: rgba(255, 255, 255, .10);
+}
+
+.theme-dark #mainnav a:hover {
+    background: rgba(255, 255, 255, .12);
+    color: #fff;
+}
+
+.theme-dark #mainnav a.active {
+    background: #22384c;
+    background: linear-gradient(to bottom, #274158, #1c2f40);
+    color: #e8f3fc;
+    border-right-color: #2d465b;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+
+.theme-dark #mainnav a.active:hover {
+    background: #2a455d;
+    color: #fff;
+}
+
+.theme-dark #crumbs { color: #8fa5b9; }
+.theme-dark #crumbs a { color: #7dbcf0; }
+.theme-dark #crumbs .sep { color: #61788c; }
+
+.theme-dark .panel {
+    background: #17232e;
+    border-color: #2b3f50;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+}
+
+.theme-dark .panel-head {
+    background: #1f3243;
+    background: -ms-linear-gradient(top, #243a4e 0%, #1b2d3d 100%);
+    background: linear-gradient(to bottom, #243a4e 0%, #1b2d3d 100%);
+    border-bottom-color: #2b4052;
+    color: #a4cff8;
+}
+
+.theme-dark .panel-note {
+    background: #332d1c;
+    border-color: #6b5a2c;
+    color: #e7d69e;
+}
+
+.theme-dark .panel-warn {
+    background: #35201e;
+    border-color: #6f3d37;
+    color: #f1b8ad;
+}
+
+.theme-dark .page-intro { color: #9fb4c7; }
+
+.theme-dark .stats td {
+    background: #192835;
+    border-color: #2b4052;
+}
+
+.theme-dark .stats .n { color: #8ec4f4; }
+.theme-dark .stats .l { color: #8fa5b9; }
+
+.theme-dark .quick-grid td {
+    background: #17232e;
+    border-color: #2b4052;
+}
+
+.theme-dark .quick-grid td:hover { background: #1e3142; }
+.theme-dark .quick-grid .q-desc { color: #8fa5b9; }
+.theme-dark .section-map .s-name { color: #a4cff8; }
+
+.theme-dark .side-box {
+    background: #17232e;
+    border-color: #2b3f50;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+}
+
+.theme-dark .side-head {
+    background: #21466b;
+    background: -ms-linear-gradient(top, #2a547a 0%, #1b3d5d 100%);
+    background: linear-gradient(to bottom, #2a547a 0%, #1b3d5d 100%);
+    text-shadow: 0 1px 0 #0e253a;
+}
+
+.theme-dark .side-list li,
+.theme-dark .side-links li,
+.theme-dark .side-stat {
+    border-bottom-color: #2b3f50;
+}
+
+.theme-dark .side-list a { color: #bfdcf7; }
+.theme-dark .side-list a:hover { background: #213548; }
+
+.theme-dark .side-list a.active {
+    background: #294863;
+    color: #eaf3fb;
+}
+
+.theme-dark .side-list .num { color: #819ab0; }
+.theme-dark .side-links a.active { color: #eaf3fb; }
+.theme-dark .side-stat b { color: #a4cff8; }
+
+.theme-dark .btn {
+    border-color: #3d566b;
+    background: #223342;
+    background: -ms-linear-gradient(top, #2a3f52 0%, #1c2c3b 100%);
+    background: linear-gradient(to bottom, #2a3f52 0%, #1c2c3b 100%);
+    color: #d6e7f7;
+}
+
+.theme-dark .btn:hover {
+    border-color: #5f96c3;
+    background: #304b62;
+    background: -ms-linear-gradient(top, #304b62 0%, #23394c 100%);
+    background: linear-gradient(to bottom, #304b62 0%, #23394c 100%);
+    color: #edf6ff;
+}
+
+.theme-dark .btn:active {
+    background: #1b2c3b;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, .4);
+}
+
+.theme-dark .btn-blue {
+    border-color: #1e4a78;
+    background: #2f6da6;
+    background: -ms-linear-gradient(top, #4385c4 0%, #28609a 100%);
+    background: linear-gradient(to bottom, #4385c4 0%, #28609a 100%);
+    color: #fff;
+    text-shadow: 0 1px 0 #12395f;
+}
+
+.theme-dark .btn-blue:hover {
+    border-color: #173e6b;
+    background: #3a7fbe;
+    background: -ms-linear-gradient(top, #5295d4 0%, #3170ac 100%);
+    background: linear-gradient(to bottom, #5295d4 0%, #3170ac 100%);
+    color: #fff;
+}
+
+.theme-dark .btn-disabled, .theme-dark .btn[disabled] {
+    color: #6f8294;
+    border-color: #2c3d4c;
+    background: #1c2833;
+}
+
+.theme-dark .txt, .theme-dark select, .theme-dark textarea {
+    border-color: #3a5267;
+    background: #0f1922;
+    color: #d9e5ef;
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, .35);
+}
+
+.theme-dark .txt:focus, .theme-dark select:focus, .theme-dark textarea:focus {
+    border-color: #6fb1ea;
+    outline-color: #6fb1ea;
+}
+
+.theme-dark .txt:-ms-input-placeholder { color: #72899e; }
+.theme-dark .txt::-ms-input-placeholder { color: #72899e; }
+.theme-dark .txt::placeholder { color: #72899e; }
+
+.theme-dark .form-row label { color: #a4b7c8; }
+.theme-dark .form-hint { color: #8fa5b9; }
+
+.theme-dark .filter-bar {
+    background: #1a2a38;
+    border-color: #2d4254;
+}
+
+.theme-dark .tbl { background: #17232e; }
+
+.theme-dark .tbl th {
+    background: #1f3243;
+    background: -ms-linear-gradient(top, #24394c 0%, #1c2d3d 100%);
+    background: linear-gradient(to bottom, #24394c 0%, #1c2d3d 100%);
+    border-color: #2e4457;
+    color: #a4cff8;
+}
+
+.theme-dark .tbl td { border-color: #2a3d4e; }
+.theme-dark .tbl tr:nth-child(even) td { background: #1a2835; }
+.theme-dark .tbl tr:hover td { background: #213548; }
+.theme-dark .tbl-sort a { color: #a4cff8; }
+.theme-dark .tbl-sort .arrow { color: #f0a184; }
+
+.theme-dark .pager { color: #8fa5b9; }
+
+.theme-dark .pager a, .theme-dark .pager span {
+    border-color: #32495d;
+    background: #17232e;
+    color: #7dbcf0;
+}
+
+.theme-dark .pager a:hover {
+    background: #213548;
+    border-color: #5f96c3;
+}
+
+.theme-dark .pager .cur {
+    background: #2e6da4;
+    border-color: #1e4e7e;
+    color: #fff;
+}
+
+.theme-dark .pager .off {
+    color: #677b8d;
+    background: #14202a;
+    border-color: #263a4a;
+}
+
+.theme-dark .ayah {
+    background: #17232e;
+    border-color: #2b3f50;
+}
+
+.theme-dark .ayah.target {
+    border-color: #b9923f;
+    background: #2d2a1c;
+    box-shadow: 0 0 0 2px #4b3f22;
+}
+
+.theme-dark .ayah-head {
+    border-bottom-color: #2b3f50;
+    color: #93a8bb;
+}
+
+.theme-dark .ayah-ar {
+    color: #eef4f9;
+}
+
+.theme-dark .ayah-tr { border-left-color: #2c4255; }
+.theme-dark .ayah-tr .lbl { color: #8fa5b9; }
+.theme-dark .ayah-translit { color: #b1c3d3; }
+
+.theme-dark .ayah-extra { border-top-color: #2b3f50; }
+.theme-dark .ayah-extra .extra-title { color: #a4cff8; }
+
+.theme-dark .tafsir-piece {
+    background: #121c25;
+    border-color: #263b4c;
+}
+
+.theme-dark .tafsir-piece .tafsir-author { color: #8fa5b9; }
+
+.theme-dark .sura-head {
+    background: #1a2a38;
+    border-color: #2c4153;
+}
+
+.theme-dark .sura-head .sura-ar { color: #a4cff8; }
+.theme-dark .sura-head .sura-meta { color: #93a8bb; }
+
+.theme-dark .basmala img.basmala-light { display: none; }
+.theme-dark .basmala img.basmala-dark { display: block; }
+.theme-dark .basmala-ru { color: #dcc79b; }
+
+.theme-dark .read-options {
+    background: #1a2a38;
+    border-color: #2c4153;
+}
+
+.theme-dark .hadith-ar { color: #eef4f9; }
+
+.theme-dark .hadith-meta {
+    background: #121c25;
+    border-color: #263b4c;
+}
+
+.theme-dark .hadith-meta b { color: #a4cff8; }
+.theme-dark .grade { color: #93a8bb; }
+.theme-dark .hadith-list-text .more { color: #8fa5b9; }
+
+.theme-dark .prayer-head {
+    background: #1a2a38;
+    border-color: #2c4153;
+}
+
+.theme-dark .prayer-head .prayer-ar { color: #a4cff8; }
+
+.theme-dark .prayer-facts td {
+    border-color: #263b4c;
+    background: #17232e;
+}
+
+.theme-dark .prayer-facts td.k {
+    background: #1c2c3a;
+    color: #93a8bb;
+}
+
+.theme-dark .step {
+    background: #17232e;
+    border-color: #2b3f50;
+}
+
+.theme-dark .step-head {
+    background: #1c2d3b;
+    border-bottom-color: #2a3d4e;
+    color: #a4cff8;
+}
+
+.theme-dark .step-head .step-rakaat { color: #8fa5b9; }
+
+.theme-dark .prayer-text { color: #eef4f9; }
+
+.theme-dark .step-surah {
+    background: #121c25;
+    border-color: #2b4052;
+}
+
+.theme-dark .formula { border-bottom-color: #2b3f50; }
+.theme-dark .formula .formula-name { color: #a4cff8; }
+
+.theme-dark .article-block .block-title {
+    color: #a4cff8;
+    border-top-color: #2b4052;
+}
+
+.theme-dark .article-block .block-sub { color: #93a8bb; }
+
+.theme-dark .article-block.quote {
+    background: #121c25;
+    border-left-color: #4c8ac2;
+    color: #c6d5e3;
+}
+
+.theme-dark .search-big {
+    background: #1a2a38;
+    border-color: #2c4153;
+}
+
+.theme-dark .res { border-bottom-color: #2b3f50; }
+.theme-dark .res-src { color: #8fa5b9; }
+.theme-dark .res-ref { color: #a4cff8; }
+
+.theme-dark mark {
+    background: #655316;
+    color: #fff2c2;
+}
+
+.theme-dark .grid-wrap {
+    border-color: #2e4457;
+    background: #17232e;
+}
+
+.theme-dark .grid th {
+    background: #1f3243;
+    background: -ms-linear-gradient(top, #24394c 0%, #1c2d3d 100%);
+    background: linear-gradient(to bottom, #24394c 0%, #1c2d3d 100%);
+    border-color: #2e4457;
+    color: #a4cff8;
+}
+
+.theme-dark .grid th a { color: #a4cff8; }
+.theme-dark .grid td { border-color: #283c4c; }
+.theme-dark .grid tr:nth-child(even) td { background: #1a2835; }
+.theme-dark .grid tr:hover td { background: #213548; }
+
+.theme-dark .grid td.rownum {
+    background: #131d26;
+    color: #7e94a8;
+}
+
+.theme-dark .grid .null { color: #7e94a8; }
+.theme-dark .grid .cell-link:hover { color: #f0a184; }
+
+.theme-dark .schema-box {
+    background: #111b24;
+    border-color: #2b4052;
+}
+
+.theme-dark .overlay { background: rgba(3, 8, 12, .68); }
+
+.theme-dark .dialog {
+    background: #17232e;
+    border-color: #3c566e;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .55);
+}
+
+.theme-dark .dlg-title {
+    background: #21466b;
+    background: -ms-linear-gradient(top, #2a547a 0%, #1b3d5d 100%);
+    background: linear-gradient(to bottom, #2a547a 0%, #1b3d5d 100%);
+    text-shadow: 0 1px 0 #0e253a;
+}
+
+.theme-dark .dlg-foot {
+    border-top-color: #2a3d4e;
+    background: #121c25;
+}
+
+.theme-dark #notice {
+    background: #342d18;
+    border-color: #7b672f;
+    color: #f0deb0;
+}
+
+.theme-dark #notice.ok {
+    background: #1c3325;
+    border-color: #3f7550;
+    color: #b8e6c4;
+}
+
+.theme-dark #notice.err {
+    background: #3a201e;
+    border-color: #7d453d;
+    color: #f2b8ae;
+}
+
+.theme-dark .loading {
+    color: #93a8bb;
+    background: #121c25;
+    border-color: #2b4052;
+}
+
+.theme-dark .loading .dot { background: #5da4df; }
+
+.theme-dark #footer {
+    border-top-color: #243748;
+    background: #0c141b;
+    color: #8fa5b9;
+}
+
+.theme-dark #footer b { color: #a4cff8; }
+
 /* ---------- печать ---------- */
 
 @media print {
-    body { background: #fff; color: #000; }
+    body, .theme-dark body { background: #fff !important; color: #000 !important; }
     #top, #nav, #side, #footer, #crumbs, .no-print, #notice, .overlay { display: none !important; }
     #wrap { padding: 0; }
     .shell { width: auto; margin: 0; }
@@ -1242,6 +1751,15 @@ mark {
     .panel-head { border: 0; background: none; padding: 0 0 4px; }
     .ayah, .step { page-break-inside: avoid; }
     a { color: #000; text-decoration: none; }
+    .theme-dark #wrap, .theme-dark #wrap * {
+        background: transparent !important;
+        color: #000 !important;
+        border-color: #bbb !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+    .theme-dark .basmala img.basmala-light { display: block; }
+    .theme-dark .basmala img.basmala-dark { display: none; }
 }
 
 /* ---------- небольшие экраны ---------- */

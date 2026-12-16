@@ -291,7 +291,8 @@
         var html = "";
         if (sura.n !== 1 && sura.n !== 9) {
             html += '<div class="ayah basmala">' +
-                '<img src="img/basmala.png" alt="Бисмиллахир-Рахманир-Рахим" width="420" height="59">' +
+                '<img class="basmala-light" src="img/basmala.png" alt="Бисмиллахир-Рахманир-Рахим" width="420" height="59">' +
+                '<img class="basmala-dark" src="img/basmala-dark.png" alt="Бисмиллахир-Рахманир-Рахим" width="420" height="59">' +
                 '<div class="basmala-ru">С именем Аллаха, Милостивого, Милосердного!</div></div>';
         }
         for (var i = 0; i < ayats.length; i++) {

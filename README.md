@@ -44,6 +44,8 @@ no network access required.
   diacritics, and filtering by section.
 - **Database browser**: inspect every table with filters, sorting, long-value
   viewing, schema display and CSV export.
+- **Themes**: light and dark color schemes with a header toggle; the selected
+  theme is saved in the browser and works in Internet Explorer 11.
 - **Local and portable**: fixed-width classic interface, works fully offline,
   stores reading progress and preferences in the browser.
 - **Clean source data**: every text is kept in readable UTF-8 JSON files that can
