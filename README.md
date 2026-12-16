@@ -52,7 +52,7 @@ no network access required.
 ## Requirements
 
 - Python 3.8 or newer (standard library only)
-- A modern browser
+- Internet Explorer 11 or newer (any modern browser)
 
 SQLite is included with Python; no database server or Python packages are
 required.
