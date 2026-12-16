@@ -282,12 +282,21 @@ def search_collect(conn, text, src, mode):
     terms = [t for t in re.split(r"\s+", query) if t]
 
     if mode == "words" and terms:
+        patterns = [
+            re.compile(r"(?<!\w)" + re.escape(term) + r"(?!\w)")
+            for term in terms
+        ]
+
+        def matches(value):
+            folded = search_fold(value, arabic)
+            return all(pattern.search(folded) for pattern in patterns)
+    elif terms:
         def matches(value):
             folded = search_fold(value, arabic)
             return all(term in folded for term in terms)
     else:
         def matches(value):
-            return query in search_fold(value, arabic)
+            return False
 
     rows = []
 
