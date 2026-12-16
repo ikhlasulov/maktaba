@@ -1265,6 +1265,8 @@ mark {
 
 .theme-dark a { color: #7dbcf0; }
 .theme-dark a:hover { color: #f0a184; }
+.theme-dark .brand-link { color: #fff; }
+.theme-dark .brand-link:hover { color: #fff; }
 
 .theme-dark h1, .theme-dark h2, .theme-dark h3, .theme-dark h4 {
     color: #e6eef7;
