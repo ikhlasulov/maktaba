@@ -20,7 +20,7 @@
             var p = prayers[i];
             html += '<li><a href="#/namaz/prayer/' + p.code + '"' +
                 (active === p.code ? ' class="active"' : "") + ">" + App.esc(p.name) +
-                '<span class="num">' + App.esc(p.start_time || "") + "</span></a></li>";
+                "</a></li>";
         }
         html += "</ul></div></div>";
 
@@ -101,7 +101,7 @@
 
         html += '<div class="panel"><div class="panel-head">Молитвы</div><div class="panel-body flush">' +
             '<table class="tbl"><tr><th style="width:110px">Молитва</th><th>Вид</th>' +
-            '<th class="num" style="width:80px">Ракааты</th><th style="width:80px">Время</th>' +
+            '<th class="num" style="width:80px">Ракааты</th>' +
             '<th style="width:110px">Длительность</th><th class="num" style="width:60px">Шагов</th>' +
             '<th style="width:70px">Читать</th></tr>';
         for (var i = 0; i < prayers.length; i++) {
@@ -110,7 +110,6 @@
                 App.esc(p.name) + "</a></td>" +
                 "<td>" + App.esc(p.kind || "") + "</td>" +
                 '<td class="num">' + App.esc(p.rakaats) + "</td>" +
-                "<td>" + App.esc(p.start_time || "") + "</td>" +
                 "<td>" + App.esc(p.duration || "") + "</td>" +
                 '<td class="num">' + App.esc(p.steps_count) + "</td>" +
                 '<td><a href="#/namaz/prayer/' + p.code + '">открыть</a></td></tr>';
@@ -177,7 +176,6 @@
                     '<tr><td class="k">Вид</td><td>' + App.esc(p.kind || "") + "</td></tr>" +
                     '<tr><td class="k">Ракааты</td><td>' + App.esc(p.rakaats) +
                     (p.rakaats_formula ? " (" + App.esc(p.rakaats_formula) + ")" : "") + "</td></tr>" +
-                    '<tr><td class="k">Время</td><td>' + App.esc(p.start_time || "") + "</td></tr>" +
                     '<tr><td class="k">Длительность</td><td>' + App.esc(p.duration || "") + "</td></tr>" +
                     '<tr><td class="k">Структура</td><td>' + App.esc(p.instruction || "") + "</td></tr>" +
                     '<tr><td class="k">Шагов</td><td>' + App.esc(p.steps_count) + "</td></tr>" +

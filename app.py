@@ -116,7 +116,6 @@ COLUMN_LABELS = {
     "section": "Раздел",
     "sections_count": "Книг",
     "source": "Источник",
-    "start_time": "Время",
     "step_code": "Код шага",
     "step_no": "Шаг",
     "step_title": "Название шага",
@@ -146,7 +145,7 @@ TABLE_INFO = [
     ("Коран", "quran_tafsir", "Тафсир Корана: полные толкования аятов, автор (Ибн Касир, ас-Саади)."),
     ("Хадисы", "hadith_collections", "9 сборников хадисов: названия, авторы, число хадисов и книг."),
     ("Хадисы", "hadiths", "16386 хадисов: русский и арабский текст, номер, книга, оценка достоверности, источник."),
-    ("Намаз", "namaz_prayers", "6 молитв суток: вид, число ракаатов, время, структура, описание."),
+    ("Намаз", "namaz_prayers", "6 молитв суток: вид, число ракаатов, структура, описание."),
     ("Намаз", "namaz_step_pages", "Шаги молитв: строка = шаг со всеми текстами шага."),
     ("Намаз", "namaz_prayer_pages", "Полный текст каждой молитвы одной строкой."),
     ("Намаз", "namaz_articles", "6 статей раздела «Намаз»."),
@@ -357,12 +356,12 @@ def search_collect(conn, text, src, mode):
 
     if want_namaz:
         for r in conn.execute(
-            "SELECT name, kind, rakaats, rakaats_formula, duration, start_time, "
+            "SELECT name, kind, rakaats, rakaats_formula, duration, "
             "subtitle, instruction, description, surah_note, recite_early, recite_late "
             "FROM namaz_prayers ORDER BY id"
         ):
             for field in (
-                "name", "kind", "rakaats", "rakaats_formula", "duration", "start_time",
+                "name", "kind", "rakaats", "rakaats_formula", "duration",
                 "subtitle", "instruction", "description", "surah_note",
                 "recite_early", "recite_late",
             ):
