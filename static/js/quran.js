@@ -192,12 +192,6 @@
                 '<div class="sura-meta">' + App.esc(sura.name_lat) + " · " + sura.ayats_count +
                 " аятов · " + App.esc(sura.type_ru) + "</div></div>";
 
-            if (sura.n !== 1 && sura.n !== 9) {
-                html += '<div class="basmala">' +
-                    '<img src="img/basmala.png" alt="Бисмиллахир-Рахманир-Рахим" width="660" height="92">' +
-                    '<div class="basmala-ru">С именем Аллаха, Милостивого, Милосердного!</div></div>';
-            }
-
             html += '<div class="sura-nav">';
             html += '<span class="left">';
             if (sura.n > 1) {
@@ -295,6 +289,11 @@
             return;
         }
         var html = "";
+        if (sura.n !== 1 && sura.n !== 9) {
+            html += '<div class="basmala">' +
+                '<img src="img/basmala.png" alt="Бисмиллахир-Рахманир-Рахим" width="300" height="42">' +
+                '<div class="basmala-ru">С именем Аллаха, Милостивого, Милосердного!</div></div>';
+        }
         for (var i = 0; i < ayats.length; i++) {
             var a = ayats[i];
             var ref = sura.n + ":" + a.ayat;
