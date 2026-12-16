@@ -1,6 +1,7 @@
 html, body {
     margin: 0;
     padding: 0;
+    height: 100%;
 }
 
 body {
@@ -9,6 +10,8 @@ body {
     background: #e6eef6;
     background: linear-gradient(to bottom, #eaf2fa 0, #e2ebf4 320px, #e8eef5 100%);
     -ms-text-size-adjust: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
 img { border: 0; }
@@ -272,6 +275,8 @@ hr {
 
 #wrap {
     padding: 12px 0 26px;
+    flex: 1 0 auto;
+    min-height: 0;
 }
 
 #crumbs {
