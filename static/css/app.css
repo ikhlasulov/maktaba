@@ -809,21 +809,21 @@ label.check input { vertical-align: -2px; margin-right: 4px; }
 
 .basmala {
     text-align: center;
-    margin: 0 0 12px;
-    padding: 4px 0 2px;
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
 
 .basmala img {
     display: block;
-    width: 300px;
+    width: 420px;
     max-width: 100%;
     height: auto;
-    margin: 0 auto 6px;
+    margin: 0 auto 8px;
 }
 
 .basmala-ru {
     color: #173e6b;
-    font: 14px/1.4 Georgia, "Times New Roman", serif;
+    font: 15px/1.4 Georgia, "Times New Roman", serif;
 }
 
 .sura-nav {
