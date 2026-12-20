@@ -767,7 +767,7 @@ class Handler(BaseHTTPRequestHandler):
                     params.append(book_value)
             if num:
                 try:
-                    num_value = int(num)
+                    num_value = float(num) if "." in num else int(num)
                 except ValueError:
                     num_value = None
                 if num_value is not None:
