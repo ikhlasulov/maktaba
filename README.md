@@ -167,7 +167,8 @@ belong to their respective authors and rights holders.
 - **Tafsir**: Ibn Kathir, as-Saadi.
 - **Hadith collections**: Bukhari, Muslim, Abu Dawud, Tirmidhi, an-Nasa'i, Ibn
   Majah, Malik, an-Nawawi and the forty Qudsi hadiths.
-- **Icons and basmala calligraphy**: project artwork.
+- **Icons**: based on the [Tango icon theme](https://commons.wikimedia.org/wiki/Tango_icons) (Tango Desktop Project).
+- **Basmala calligraphy**: project artwork.
 
 The source materials are provided for personal study and reading. Please respect
 the rights of the original authors and publishers when reusing them.
