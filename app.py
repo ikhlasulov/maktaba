@@ -481,46 +481,21 @@ class Handler(BaseHTTPRequestHandler):
         self.do_GET()
 
     def do_POST(self):
-        parsed = urlparse(self.path)
-        try:
-            data = self.read_json()
-            self.api_write(unquote(parsed.path), data, "POST")
-        except BrokenPipeError:
-            pass
-        except Exception as exc:
-            traceback.print_exc()
-            try:
-                self.send_api_error(str(exc), 500)
-            except Exception:
-                pass
+        self.reject_write("POST")
 
     def do_PUT(self):
-        parsed = urlparse(self.path)
-        try:
-            data = self.read_json()
-            self.api_write(unquote(parsed.path), data, "PUT")
-        except BrokenPipeError:
-            pass
-        except Exception as exc:
-            traceback.print_exc()
-            try:
-                self.send_api_error(str(exc), 500)
-            except Exception:
-                pass
+        self.reject_write("PUT")
 
     def do_DELETE(self):
+        self.reject_write("DELETE")
+
+    def reject_write(self, method):
         parsed = urlparse(self.path)
+        self.close_connection = True
         try:
-            data = self.read_json()
-            self.api_write(unquote(parsed.path), data, "DELETE")
+            self.api_write(unquote(parsed.path), None, method)
         except BrokenPipeError:
             pass
-        except Exception as exc:
-            traceback.print_exc()
-            try:
-                self.send_api_error(str(exc), 500)
-            except Exception:
-                pass
 
     def serve_static(self, path):
         if path in ("", "/"):
