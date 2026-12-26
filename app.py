@@ -489,6 +489,9 @@ class Handler(BaseHTTPRequestHandler):
     def do_DELETE(self):
         self.reject_write("DELETE")
 
+    def do_PATCH(self):
+        self.reject_write("PATCH")
+
     def reject_write(self, method):
         parsed = urlparse(self.path)
         self.close_connection = True
