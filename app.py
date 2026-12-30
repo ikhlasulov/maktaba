@@ -422,7 +422,8 @@ class Handler(BaseHTTPRequestHandler):
     server_version = "Maktaba/1.0"
 
     def log_message(self, fmt, *args):
-        if self.path.startswith("/api/"):
+        path = getattr(self, "path", "") or ""
+        if path.startswith("/api/"):
             sys.stderr.write("%s - %s\n" % (self.address_string(), fmt % args))
 
     def send_bytes(self, body, content_type, status=200, extra=None):
