@@ -185,7 +185,9 @@ def like_escape(text):
 
 
 ARABIC_RE = re.compile(r"[\u0600-\u06FF]")
-ARABIC_DIACRITICS_RE = re.compile(r"[\u064B-\u065F\u0670\u0640]")
+ARABIC_DIACRITICS_RE = re.compile(
+    r"[\u0610-\u061A\u064B-\u065F\u0670\u0640\u06D6-\u06DC\u06DF-\u06ED]"
+)
 ARABIC_FOLD = str.maketrans({
     "\u0623": "\u0627",  # أ
     "\u0625": "\u0627",  # إ
